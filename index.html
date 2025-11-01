@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <main class="container">
+        <h1>API: personajes rick and morty</h1>
+        <section class="controls">
+            <div class="inputs">
+                <input id="name" placeholder="Nombre">
+                <input id="status" placeholder="Estado (alive, dead, unknown)">
+                <input id="species" placeholder="Especie">
+                <input id="type" placeholder="Tipo">
+                <input id="gender" placeholder="Género (female, male, genderless, unknown)">
+            </div>
+
+            <div class="buttons">
+                <button id="getAll">Obtener todos los personajes</button>
+                <button id="getFiltered">Filtrar</button>
+            </div>
+        </section>
+
+        <section id="message" class="message" aria-live="polite"></section>
+
+        <section id="output"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
